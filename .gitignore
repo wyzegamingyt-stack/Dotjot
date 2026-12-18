@@ -1,0 +1,47 @@
+# === DotJot : dépôt de distribution. Le code source ne doit JAMAIS y entrer. ===
+# Stratégie "liste blanche" : on ignore tout, puis on autorise le strict nécessaire.
+*
+!.gitignore
+!LICENSE
+!LICENSE.electron
+!THIRD-PARTY-NOTICES.md
+!README.md
+!.github/
+!.github/**
+# Rappel : l'installateur (.exe) va dans GitHub Releases, pas dans git.
+
+# Filets de sécurité (au cas où la liste blanche serait modifiée)
+src/
+app/
+node_modules/
+dist/
+out/
+build/
+release/
+*.asar
+*.asar.unpacked
+*.exe
+*.msi
+*.zip
+*.7z
+*.js
+*.ts
+*.map
+*.sql
+.env
+.env.*
+*.env
+config.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+*.crt
+id_rsa*
+secrets*
+credentials*
+COMPTES.md
+*.log
+.DS_Store
+Thumbs.db
