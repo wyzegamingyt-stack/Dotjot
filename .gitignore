@@ -8,6 +8,10 @@
 !README.md
 !.github/
 !.github/**
+!CONTRIBUTING.md
+!SECURITY.md
+!assets/
+!assets/**
 # Rappel : l'installateur (.exe) va dans GitHub Releases, pas dans git.
 
 # Filets de sécurité (au cas où la liste blanche serait modifiée)
