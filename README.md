@@ -60,7 +60,7 @@ chaque nouvelle Release.
 
 - **Issues** : [ouvrir un ticket](../../issues)
 - **Contact :** frenchdevstudiosshop@gmail.com · Discord : mrx.0
-- **Site :** https://dotjot.frenchdevstudiosshop.workers.dev
+- **Site :** https://dotjot.pages.dev/
 
 ## Licence
 
